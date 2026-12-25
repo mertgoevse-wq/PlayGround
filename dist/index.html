@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ravenbridge Mystery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="mist" aria-hidden="true"></div>
+  <header class="topbar">
+    <button class="brand" id="homeBtn" aria-label="Return to map"><span class="crest">R</span><span><small>RAVENBRIDGE</small><strong>MYSTERY ARCHIVE</strong></span></button>
+    <div class="status"><span class="moon">◐</span><div><small>October 31</small><strong id="clock">11:47 PM</strong></div></div>
+  </header>
+
+  <main>
+    <aside class="sidebar">
+      <div class="year"><small>CASE FILE</small><strong>№ 1987</strong></div>
+      <nav id="chapters" aria-label="Case chapters"></nav>
+      <div class="inventory">
+        <small>FOUND EVIDENCE</small>
+        <div id="inventory" class="evidence"></div>
+      </div>
+    </aside>
+
+    <section class="stage">
+      <div class="chapter-head">
+        <div><small id="chapterLabel">CHAPTER I</small><h1 id="title">The Vanishing Light</h1></div>
+        <div class="progress"><span id="progressText">0 / 4 clues</span><div><i id="progressBar"></i></div></div>
+      </div>
+
+      <div class="scene" id="scene">
+        <div class="scene-art" id="sceneArt">
+          <div class="window"><span></span><span></span><span></span></div>
+          <div class="table"><div class="quill"></div><div class="paper"></div></div>
+          <div class="lamp"><i></i></div>
+        </div>
+        <div class="story">
+          <p class="location" id="location">THE NORTH TOWER · 11:47 PM</p>
+          <p id="story"></p>
+          <div id="clues" class="clues"></div>
+          <button id="continueBtn" class="continue">CONTINUE <span>→</span></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-card"><button class="close" id="closeModal">×</button><small id="modalType">EVIDENCE FOUND</small><h2 id="modalTitle"></h2><p id="modalText"></p><button id="addEvidence" class="continue">ADD TO CASE FILE</button></div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
