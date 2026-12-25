@@ -1,7 +1,0 @@
-{
-  "name": "ravenbridge-mystery",
-  "private": true,
-  "scripts": {
-    "build": "node build.mjs"
-  }
-}
