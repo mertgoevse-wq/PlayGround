@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#070912"><title>AURORA: PSYCORE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+ <canvas id="world" aria-label="Spielbereich"></canvas>
+ <div class="grain"></div>
+ <header class="topbar"><a class="brand" href="#" aria-label="Aurora Psycore"><span class="brand-mark">✳</span><span>AURORA <b>PSYCORE</b></span></a><div class="top-right"><span class="status"><i></i> AUDIO ENGINE READY</span><button id="soundToggle" class="icon-btn" title="Ton umschalten">♫</button></div></header>
+ <section id="home" class="screen">
+  <div class="hero-copy"><div class="eyebrow"><span class="eyeline"></span> RHYTHM / REALITY / RECODED</div><h1>DON'T JUST<br><em>HEAR</em> THE<br>MUSIC.</h1><p class="hero-sub">Become the pulse.</p><p class="hero-desc">A precision rhythm runner through the neon unknown.<br>Every beat is a new dimension.</p><div class="hero-actions"><button id="playBtn" class="primary"><span>▶</span> ENTER THE PULSE <b>↗</b></button><span class="micro-note">ONE TOUCH. INFINITE FLOW.</span></div></div>
+  <div class="hero-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><div class="core"><div class="core-inner"></div><i></i></div><div class="art-label label-top">FIG. 01 <span>—</span> QUANTUM CORE</div><div class="art-label label-bottom">SYNC STATUS <b>LOCKED</b></div><div class="crosshair">+</div><div class="beat-rings"><b></b><b></b><b></b><b></b><b></b></div></div>
+  <div class="home-bottom"><div class="stat"><span>01</span><small>WORLD</small><b>NEON GENESIS</b></div><div class="stat"><span>120</span><small>BPM</small><b>LIVE SYNC</b></div><div class="stat"><span>∞</span><small>YOUR RHYTHM</small><b>YOUR REALITY</b></div><div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div></div>
+ </section>
+ <section id="game" class="screen hidden"><div class="hud"><div><small>NEON GENESIS</small><strong id="score">000000</strong></div><div class="hud-center"><span id="combo">COMBO <b>0</b></span><div class="beat-meter"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><button id="pauseBtn" class="icon-btn">Ⅱ</button></div><div id="judge" class="judge">PERFECT</div><div class="game-help">TAP / SPACE TO JUMP <span>•</span> LAND ON THE BEAT</div><div id="pauseOverlay" class="pause-overlay hidden"><div class="eyebrow">SIGNAL PAUSED</div><h2>Catch your<br><em>breath.</em></h2><button id="resumeBtn" class="primary">RESUME <b>↗</b></button><button id="exitBtn" class="text-btn">EXIT TO MENU</button></div></section>
+ <footer><span>© 2026 AURORA SYSTEMS</span><span>BUILT FOR THE BEAT <b>✳</b></span><span>V.01 — EXPERIMENTAL</span></footer>
+</main><script src="game.js"></script>
+</body></html>
